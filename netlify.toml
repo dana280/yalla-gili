@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+
+# Daily email to Gili at 12:00 noon Israel time (09:00 UTC)
+# After deploying, set these environment variables in Netlify:
+# ANTHROPIC_API_KEY = your Anthropic API key
+# GILI_EMAIL = giliargentaro@gmail.com
+# GMAIL_SENDING = enabled (see README)
